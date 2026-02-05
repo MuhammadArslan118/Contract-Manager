@@ -1,0 +1,7 @@
+{
+  "name": "EtherFlow - Dynamic Smart Contract UI",
+  "description": "A developer-friendly Web3 dApp to interact with any smart contract by just providing an ABI and address. Supports Sepolia and Base Sepolia networks.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
